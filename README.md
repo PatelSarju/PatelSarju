@@ -24,7 +24,7 @@ Computer Science & Engineering graduate focused on **Machine Learning, Deep Lear
 - 🎓 **Education:** B.Tech in Computer Science & Engineering
 - 💼 **Experience:** Former AI Intern at **Codec Technologies** and **CODTECH IT SOLUTIONS**
 - 🎯 **Focus:** End-to-end ML pipelines, neural architectures & model deployment
-- 📍 **Location:** Gujarat, India
+- 📍 **Location:** Surat, Gujarat, India
 
 </td>
 </tr>
